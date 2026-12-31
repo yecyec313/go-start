@@ -1,4 +1,4 @@
-module go-start
+module github.com/yecyec313/go-start
 
 go 1.27.2
 

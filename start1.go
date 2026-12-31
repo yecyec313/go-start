@@ -4,10 +4,11 @@ import (
 	"encoding/json"
 
 	"fmt"
-	compose "go-start/composition"
 	"math/rand"
 	"sync"
 	"unsafe"
+
+	compose "github.com/yecyec313/go-start/composition"
 
 	jalali "github.com/jalaali/go-jalaali"
 )

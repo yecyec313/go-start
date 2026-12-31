@@ -1,0 +1,10 @@
+# Executable files
+*.exe
+*.dll
+*.so
+*.dylib
+__debug_bin
+
+# VS Code temporary files
+.vscode/.browse.*
+.vscode/*.log

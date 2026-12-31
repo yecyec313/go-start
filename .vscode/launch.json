@@ -1,0 +1,54 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "🎯 F5 بپرس (مین اول یا دوم)",
+            "type": "go",
+            "request": "launch",
+            "mode": "auto",
+            "program": "${input:whichMain}"
+        },
+        {
+            "name": "▶ go-start (مین اول)",
+            "type": "go",
+            "request": "launch",
+            "mode": "auto",
+            "program": "${workspaceFolder}"
+        },
+        {
+            "name": "▶ FOP (مین دوم)",
+            "type": "go",
+            "request": "launch",
+            "mode": "auto",
+            "program": "${workspaceFolder}/FunctionalOptionsPattern"
+        },
+        {
+            "name": "▶▶ ترتیبی: main1 → main2",
+            "type": "go",
+            "request": "launch",
+            "mode": "auto",
+            "program": "${workspaceFolder}/runner"
+        }
+    ],
+    "inputs": [
+        {
+            "id": "whichMain",
+            "type": "pickString",
+            "description": "کدوم main اجرا شه؟",
+            "options": [
+                { "label": "فقط مین اول (go-start)", "value": "${workspaceFolder}" },
+                { "label": "فقط مین دوم (FOP)", "value": "${workspaceFolder}/FunctionalOptionsPattern" }
+            ]
+        }
+    ],
+    "compounds": [
+        {
+            "name": "▶▶ هر دو مین با هم",
+            "configurations": [
+                "▶ go-start (مین اول)",
+                "▶ FOP (مین دوم)"
+            ],
+            "stopAll": false
+        }
+    ]
+}
